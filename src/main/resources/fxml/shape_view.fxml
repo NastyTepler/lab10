@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.canvas.Canvas?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.ShapeController">
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10; -fx-alignment: center;">
+            <Button text="Добавить Круг" onAction="#addCircle" style="-fx-font-size: 14px;"/>
+            <Button text="Добавить Прямоугольник" onAction="#addRectangle" style="-fx-font-size: 14px;"/>
+            <Button text="Очистить" onAction="#clearCanvas" style="-fx-font-size: 14px;"/>
+        </HBox>
+    </top>
+    <center>
+        <Canvas fx:id="canvas" width="800" height="600" />
+    </center>
+</BorderPane>
